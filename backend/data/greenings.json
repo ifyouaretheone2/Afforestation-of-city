@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1001",
+    "name": "人民路街角绿地",
+    "district": "中心区",
+    "type": "街道绿地",
+    "area": 1200,
+    "status": "正常",
+    "lastMaintenance": "2026-04-08",
+    "manager": "市政一队",
+    "notes": "春季补植完成",
+    "createdAt": "2026-04-08T08:00:00.000Z",
+    "updatedAt": "2026-04-08T08:00:00.000Z"
+  },
+  {
+    "id": "1002",
+    "name": "滨河公园A区",
+    "district": "滨河区",
+    "type": "公园绿地",
+    "area": 8600,
+    "status": "待养护",
+    "lastMaintenance": "2026-03-21",
+    "manager": "园林二队",
+    "notes": "存在局部黄化",
+    "createdAt": "2026-03-21T07:30:00.000Z",
+    "updatedAt": "2026-03-21T07:30:00.000Z"
+  }
+]
