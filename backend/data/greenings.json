@@ -8,6 +8,8 @@
     "status": "正常",
     "lastMaintenance": "2026-04-08",
     "manager": "市政一队",
+    "lat": 31.8206,
+    "lng": 117.2272,
     "notes": "春季补植完成",
     "createdAt": "2026-04-08T08:00:00.000Z",
     "updatedAt": "2026-04-08T08:00:00.000Z"
@@ -21,6 +23,8 @@
     "status": "待养护",
     "lastMaintenance": "2026-03-21",
     "manager": "园林二队",
+    "lat": 31.8156,
+    "lng": 117.2352,
     "notes": "存在局部黄化",
     "createdAt": "2026-03-21T07:30:00.000Z",
     "updatedAt": "2026-03-21T07:30:00.000Z"

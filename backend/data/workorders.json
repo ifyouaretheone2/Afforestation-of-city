@@ -1,0 +1,43 @@
+[
+  {
+    "id": "10001",
+    "greeningId": "1001",
+    "greeningName": "人民路街角绿地",
+    "greeningDistrict": "中心区",
+    "type": "养护",
+    "title": "春季草坪修剪",
+    "description": "对人民路街角绿地的草坪进行修剪和施肥",
+    "status": "已完成",
+    "assignee": "市政一队",
+    "materials": [
+      { "name": "复合肥", "quantity": 20, "unit": "kg" },
+      { "name": "除草剂", "quantity": 5, "unit": "L" }
+    ],
+    "planStartTime": "2026-04-10T08:00:00.000Z",
+    "actualStartTime": "2026-04-10T08:30:00.000Z",
+    "actualEndTime": "2026-04-10T11:45:00.000Z",
+    "durationHours": 3.25,
+    "completionNotes": "草坪修剪完成，施肥均匀。发现少量杂草已处理。",
+    "createdAt": "2026-04-08T10:00:00.000Z",
+    "updatedAt": "2026-04-10T11:45:00.000Z"
+  },
+  {
+    "id": "10002",
+    "greeningId": "1002",
+    "greeningName": "滨河公园A区",
+    "greeningDistrict": "滨河区",
+    "type": "巡检",
+    "title": "月度绿化巡检",
+    "description": "对滨河公园A区进行月度绿化状况巡检",
+    "status": "处理中",
+    "assignee": "园林二队",
+    "materials": [],
+    "planStartTime": "2026-04-15T09:00:00.000Z",
+    "actualStartTime": "2026-04-15T09:15:00.000Z",
+    "actualEndTime": "",
+    "durationHours": 0,
+    "completionNotes": "",
+    "createdAt": "2026-04-12T14:00:00.000Z",
+    "updatedAt": "2026-04-15T09:15:00.000Z"
+  }
+]
