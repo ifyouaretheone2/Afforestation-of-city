@@ -115,7 +115,7 @@ const workorderStats = computed(() => {
 
 const mapMarkers = computed(() => {
   return greeningList.value
-    .filter((item) => item.lat && item.lng)
+    .filter((item) => item.lat !== null && item.lat !== undefined && item.lng !== null && item.lng !== undefined)
     .map((item) => ({
       ...item,
       latlng: [item.lat, item.lng],
@@ -412,7 +412,7 @@ onMounted(() => {
               <td>{{ item.area }}</td>
               <td><span :class="statusColor(item.status)">{{ item.status }}</span></td>
               <td>
-                <template v-if="item.lat && item.lng">
+                <template v-if="item.lat !== null && item.lat !== undefined && item.lng !== null && item.lng !== undefined">
                   {{ item.lat }}, {{ item.lng }}
                 </template>
                 <template v-else>-</template>

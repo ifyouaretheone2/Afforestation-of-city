@@ -106,8 +106,8 @@ app.post("/api/greenings", async (req, res) => {
     status: body.status || "正常",
     lastMaintenance: body.lastMaintenance || "",
     manager: body.manager || "",
-    lat: Number(body.lat) || null,
-    lng: Number(body.lng) || null,
+    lat: body.lat !== undefined && body.lat !== null ? Number(body.lat) : null,
+    lng: body.lng !== undefined && body.lng !== null ? Number(body.lng) : null,
     notes: body.notes || "",
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
@@ -132,8 +132,8 @@ app.put("/api/greenings/:id", async (req, res) => {
     ...original,
     ...req.body,
     area: Number(req.body?.area ?? original.area ?? 0),
-    lat: req.body.lat !== undefined ? Number(req.body.lat) : original.lat,
-    lng: req.body.lng !== undefined ? Number(req.body.lng) : original.lng,
+    lat: req.body.lat !== undefined ? (req.body.lat === null ? null : Number(req.body.lat)) : original.lat,
+    lng: req.body.lng !== undefined ? (req.body.lng === null ? null : Number(req.body.lng)) : original.lng,
     updatedAt: new Date().toISOString(),
   };
 
